@@ -9,11 +9,13 @@ jobs:
 
   test:
     runs-on: ubuntu-latest
+    needs: build
     steps:
       - name: Test Phase
         run: echo "Run Test Case"
   deploy:
     runs-on: ubuntu-latest
+    needs: test
     steps:
       - name: Deploy
         run: echo "deploy the app"
