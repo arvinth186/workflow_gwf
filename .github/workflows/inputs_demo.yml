@@ -6,6 +6,11 @@ on:
         description: The variable name
         required: true
         default: dev
+        type: choice
+        options:
+          - dev
+          - test
+          - prod
 
 jobs:
   input_demo:
