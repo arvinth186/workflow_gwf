@@ -7,7 +7,7 @@ on:
       - 'release/**'
   pull_request:
     branches:
-      -main # when Pull Request is raised against main branch then workflow will be triggered
+      - main # when Pull Request is raised against main branch then workflow will be triggered
 
 jobs:
   build:
