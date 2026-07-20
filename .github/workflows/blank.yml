@@ -6,6 +6,6 @@ jobs:
     steps:
       - name: Hello Step
         run: |
-        echo "This is one"
-        echo "This is two"
+          echo "This is one"
+          echo "This is two"
         
