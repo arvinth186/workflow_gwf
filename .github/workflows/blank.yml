@@ -1,11 +1,14 @@
 name: Hello World
 on: push
 jobs:
-  build:
+  action-demo:
     runs-on: ubuntu-latest
     steps:
-      - name: Build Step
-        run: |
-          echo "This is build step"
-          echo "Helo,${{vars.MY_NAME}}"
+      - name: checkout code
+        uses: actions/checkout@v4
+      - name: print index html file
+        run: cat index.html
+
+        
+        
           
