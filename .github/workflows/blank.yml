@@ -1,5 +1,14 @@
 name: Hello World
-on: push
+on:
+  push:
+    branches:
+      - main
+      - develop
+      - 'release/**'
+  pull_request:
+    branches:
+      - main # when Pull Request is raised against main branch then workflow will be triggered
+
 jobs:
   action-demo:
     runs-on: ubuntu-latest
